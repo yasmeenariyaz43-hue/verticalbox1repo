@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Stats Card</title>
+    <style>
+        body {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f4f8;
+    margin: 0;
+}
+
+.card-container {
+    background-color: #8c71ac; /* A light purple tone */
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    /* Optional: Add a subtle border bottom to separate header visually */
+    /* border-bottom: 1px solid rgba(255, 255, 255, 0.3); */ 
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.stat-item {
+    background-color: rgba(255, 255, 255, 0.2); /* A semi-transparent white background */
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.stat-item:last-child {
+    margin-bottom: 0;
+}
+
+.stat-label {
+    margin: 0;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.stat-value {
+    margin: 5px 0 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Add basic responsiveness */
+@media (max-width: 400px) {
+    .card-container {
+        max-width: 90%;
+    }
+    .stat-value {
+        font-size: 20px;
+    }
+}
+</style>
+<body>
+    <div class="card-container">
+        <div class="card-header">
+            <h2>Highest & Average CTC</h2>
+        </div>
+        <div class="stat-item">
+            <p class="stat-label">Expected Increase in Salary Potential</p>
+            <p class="stat-value">60%</p>
+        </div>
+        <div class="stat-item">
+            <p class="stat-label">Average CTC</p>
+            <p class="stat-value">₹6.1 LPA</p>
+        </div>
+        <div class="stat-item">
+            <p class="stat-label">Highest CTC</p>
+            <p class="stat-value">₹36 LPA</p>
+        </div>
+    </div>
+</head>
+</body>
+</html>
+
+
